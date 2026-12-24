@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="한영넉스 TPR-3P 3상 사이리스터 전력조정기 전체 사양 카드뉴스. 200A부터 500A까지, 한국어·베트남어·영어 버전.">
+  <meta name="theme-color" content="#111827">
+  <title>TPR-3P | 200A부터 500A까지 — HANYOUNG NUX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="site-header">
+      <a class="brand" href="https://hanyoungnux.com/" target="_blank" rel="noopener" aria-label="HANYOUNG NUX 공식 홈페이지">
+        <img src="assets/hanyoung-nux-logo.png" width="262" height="31" alt="HANYOUNG NUX">
+      </a>
+      <p>INDUSTRIAL HEAT CONTROL <span>／</span> TPR-3P</p>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">THREE-PHASE THYRISTOR POWER REGULATOR</p>
+        <h1 id="page-title">200A부터 500A까지,<br>TPR-3P를 소개합니다.</h1>
+        <p class="lead">200A부터 500A까지, TPR-3P 전체 사양을 8장으로 확인하세요.</p>
+      </div>
+      <nav class="languages" aria-label="언어 선택">
+        <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" data-lang="vi" aria-pressed="false">Tiếng Việt</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </nav>
+    </section>
+
+    <section class="viewer" aria-label="TPR-3P 카드뉴스">
+      <div class="canvas-wrap">
+        <canvas id="card" width="1080" height="1350" role="img" aria-label="TPR-3P 카드 1 / 8"></canvas>
+      </div>
+      <div class="controls">
+        <button id="previous" class="arrow" type="button" aria-label="이전 카드">←</button>
+        <p id="counter" aria-live="polite">01 / 08</p>
+        <button id="next" class="arrow" type="button" aria-label="다음 카드">→</button>
+        <button id="download" class="download" type="button">현재 카드 저장</button>
+        <button id="download-all" class="download secondary" type="button">8장 모두 저장</button>
+      </div>
+      <p id="card-description" class="sr-only" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <p>제품 사양 및 공식 이미지는 HANYOUNG NUX TPR-3P 제품 페이지를 기준으로 작성했습니다.</p>
+      <a href="https://hanyoungnux.com/product/product_view.php?num=126&amp;lcode=02&amp;mcode=0202&amp;pcode=1306100120&amp;scode=0202005" target="_blank" rel="noopener">공식 제품 사양 보기 ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
