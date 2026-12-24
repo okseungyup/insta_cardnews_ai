@@ -29,8 +29,7 @@ body{font-family:"Pretendard","Noto Sans VX","Malgun Gothic",sans-serif}
 
 /* 상단 CI 헤더 */
 .wm{position:absolute;top:48px;left:78px;right:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.ci-pill{display:inline-flex;align-items:center;gap:14px;background:#fff;padding:10px 18px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
-.ci-pill img{height:34px;width:auto;display:block;object-fit:contain}
+.ci-logo{height:42px;width:auto;display:block}
 .ci-sub{font-size:24px;font-weight:700;letter-spacing:.04em;color:rgba(255,255,255,.88);white-space:nowrap}
 
 .body{position:absolute;left:78px;right:64px;top:148px;bottom:124px;display:flex;flex-direction:column}
@@ -96,7 +95,7 @@ body{font-family:"Pretendard","Noto Sans VX","Malgun Gothic",sans-serif}
 <header class="sticky top-0 z-20 bg-[#0B2344] text-white border-b-4 border-[#D61F26]">
   <div class="mx-auto max-w-[1400px] px-4 py-3 flex flex-wrap items-center gap-x-6 gap-y-3">
     <div class="flex items-center gap-3 mr-auto">
-      <span class="inline-flex items-center bg-white rounded px-2.5 py-1">
+      <span class="inline-flex items-center">
         <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQQAAAAmCAMAAAAVxRWxAAAAn1BMVEUAAADQAA7QAA7QAA7QAA3QAA7QAA3QAA7QAA3QAA3QAA7QAA7QAA7QAA3QAA7QAA7QAA3QAA7QAA3QAA7QAA3QAA3QAA7QAA3QAA7QAA7QAA3QAA7QAA3QAA7QAA7QAA7QAA7QAA7QAA3QAA3QAA7QAA3QAA7QAA3QAA7QAA3QAA3QAA3QAA3QAA3QAA3QAA3QAA3QAA3QAA7QAA3QAA6zvKNZAAAANHRSTlMAosHeDtQIxGRKzvrrRju9ILAxyZ0EmHHZql2ME4iB8u/nN5C2PeNQd1Y+GkJtKmklfPaTUILXGAAABk9JREFUaN7lmel6qjAQhkdkcwPFioi4HhQR9+b+r+2UyYZQOPFpzy+/PzTBbO9MJkMKby2vR9Zr8gnvLLNNvtQ24Z01yxk8bvDOOpBcKbyzBshgCe+sbJ0ziOGtZeUMNjq8s/6QXA78WBP4RqZ8PYH/Ls8+hxdokP69rUNkMGWlUVfT9ldW2BqWZgVbQB0DS9O0cZeNcW9rBVlWywPTHcexEYpd1g264wctDj7ddr8fuPMdCKVtzR1rGY/Ne00LfNDd7lO/7mFSxNxZzFxLi89Q1Ic1Go39fCltXEs7werpxrKsjYx0o8Cyuq3uygj2G6fEDtu1eBHDw/wpYHYAtSRUNqBapKyU1u35rBd5aR0BwHVDhNoC0hTLQ76SvNCFqEdKMkxB9fPB6vomFIRLDwBc0caXHj4TAPe40JRUM6JJQAfn6tdCcPkAdRBWAKv8ycw07LGCty+tatgAQecQpD5AWqEeggUWkVrWQXDhjtWjSpbUu/wbwoRbc1wHgZyp8femDDUGwJVUlLwEYRXh+GPSCCH2CXmsCde2BoIGMML6e02W1AjBI0xrvQ7CB+h94Qo3rApxqRWFqhBQHgCYAWmG0CP7gQnRgc+lCmHDIOjUMwcgVynX3BwTpEEdCWHf6aRfSgYBCyxL4Qof1Gs6fA+ct7fL7tBmxWMzhHi6yDVtcavK/b6JWy3LiCoQSEDB7DimGgjCnqsMUNmKbhMVCNLyZ1k2gMmiEJgrHAAujNeKzlxgT2lFe9IIwQaqI4Mg/Knl0XN3UoWQsNKcmaoeAtj4xipmSZESBOmOrVoIfH/t2WsXPulwhTlHtKPlSxCyBzWvB9+pXdghHD+xGyCAj6/+AACb4QlUINyoC+HK6yFwV0gn+POLScSvJIUNPTpfgXCnDDKoh9AWRUr53gSBnSShzJKUICTIAA/qXlYPgdnXwggcs1OtZL8O3VTqEC5gsIkoQODhY9EIIaPnSBQx31aDMMeB6JF/aoJg7gtRvUsTi5JielCflSDIqY5ADcKIRvtGCHDCl67LV1GFMBuect0OEoJFexij8zRBwLWxSWfsLCopxVAEoSoEkxojbIQQSAg1ntAXEITHdpLcs29VCGUhhGhFbdrCfhshQFs4woDlFSUN8TUkqhD0K/3lzyCYEgJqhtH5D8JVg0BtYVN+QTOEqzhEwueU/Hk6ekd5O9zRdSa/C2Gywr/HH6AK4cAilIPPWyMEMNiPweZptpRMYCN1CMvnTX9wWy338FMIMPAwTDvKEGY4DX4CJs0QfL72lLYqK3rgTlfYDju6HQ4iEZCB1f0xBMPPDdIb10B4bPq5NisBoc37c/EMVoSwFX4jxat7kKpCMG18eL8L4ROjwei7u9UVTefMXNDhEDzx4YU9jxQh6Ij0CiUtaVNb2RMozMOvQghzQ3gHXGANhFKeYIuzLkQPV4QA8XeRUd/Qz7yzKoQM8BH8HgRu1hEe+auhEgRffNdfaNBThHCVJpT6w3qdqkLweBL4GoQFPrUqBPFlvmeBfqwEAYFpcsRQBYJMHxMo6MrGVYewhZCgpi9AmNMTTd72mesChBnrmCX2fiUwViFkPexWNp8rQZDpow1Cd4JKXoIABktCo1oIRhkCJ+cA1a3gGHc5q1j+2ewJibx/onxjVQigEdSYTaUT8EyKQ9iZwy9lMGu8TzgRpjj0Jq4aBI88BYUlhSDX9QkA4p7Jq0BYlCAsaCCQ34AbZQhZn98IjXw/5gVjwr1EqskTkL2UEgSslyZNaUETd0kWUDns+rkZwglcuenY1vBUIcBtTSpqR2xa6hBg+TqEOe/13Alj0heBESNcP3oOUnEzhC30i0vsYmRUhgCRQUrSTJE4qkOA9GUIUb/YwNYYBJ/dcgp9lK+fV9X7hIuOj2uxiY8PBQhVI/auov4lCBC1XoQACZG6ArtyDwsXpUW7kqQJwrBTmIr4KvLVIUC02IidcDdB6KAOARVN3c0rEKAjyCcA2LTlsBv5om6P53GOndMpufFBwyRJQj3rOM7R4ZPXTzvntIXhwHFOIqZ6X6UBbzZ0PM+5wJMu9tz3F/YNnmR6R0cI+5t8jbQbZGKso3M86lBQ5u1yDTwQspfT6TIUxWQxnU4XRzrA0lg/VgaST69heN4my9C2bb38f9w0TQ4nVvoLnMq4OXsaXvQAAAAASUVORK5CYII=" alt="HANYOUNG NUX" class="h-6 w-auto object-contain" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'HANYOUNG NUX',className:'text-[#D61F26] font-black text-sm tracking-wide'}))">
       </span>
       <span class="text-base font-bold text-white/90">VX Series Card News</span>
@@ -188,7 +187,7 @@ $('#cards').innerHTML=BG.map((b,i)=>`<section><div class="frame rounded-xl shado
  <img class="bg" crossorigin="anonymous" alt="" src="${b.src}" style="object-position:${b.pos}">
  <div class="grid-lines"></div><div class="shade"></div><div class="edge"></div>
  <div class="wm">
-   <span class="ci-pill"><img class="ci-img" crossorigin="anonymous" src="${CI_LOGO}" alt="HANYOUNG NUX CI"></span>
+   <img class="ci-logo" crossorigin="anonymous" src="${CI_LOGO}" alt="HANYOUNG NUX CI">
    <span class="ci-sub">VX SERIES · PID CONTROLLER</span>
  </div>
  <div class="body"></div>
