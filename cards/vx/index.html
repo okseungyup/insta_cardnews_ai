@@ -156,7 +156,7 @@ th:{ui:{one:'ดาวน์โหลด PNG',all:'ดาวน์โหลด�
  c2:{g:'คุณสมบัติ 01',t:'{จอ LCD มุมมองกว้าง} และการตั้งค่าที่ง่ายดาย',i:['จอ Negative LCD สว่างคมชัด — อ่านค่าได้ชัดเจนแม้ในพื้นที่แสงน้อย','รองรับแอปสมาร์ทโฟนและ USB Loader — ตั้งค่าพารามิเตอร์ได้โดยไม่ต้องจ่ายไฟเลี้ยงหลัก','ฟังก์ชัน Program-less — เชื่อมต่อกับ PLC ได้ง่าย โดยไม่ต้องเขียนโปรแกรมสื่อสาร']},
  c3:{g:'คุณสมบัติ 02',t:'สุ่มตัวอย่างเร็ว {50ms} และความแม่นยำ {±0.2%}',i:['รอบการสุ่มตัวอย่าง 50ms — ตอบสนองทันทีแม้อุณหภูมิเปลี่ยนแปลงอย่างรวดเร็ว','ความแม่นยำอินพุต ±0.2% — ทำงานร่วมกับการควบคุม PID แบบ 2-DOF เพื่อลดโอเวอร์ชูต','รองรับการสื่อสาร RS-485 (MODBUS-RTU) — พร้อมซอฟต์แวร์เฉพาะ TCS ใช้งานได้ฟรี']},
  c4:{g:'การใช้งาน',t:'เหมาะกับ{งานอุตสาหกรรมหลากหลาย} ที่ต้องควบคุมอุณหภูมิอย่างแม่นยำ',i:['เครื่องฉีดและอัดรีดพลาสติก — รักษาอุณหภูมิกระบอกและแม่พิมพ์ให้คงที่','เครื่องบรรจุภัณฑ์ — ควบคุมอุณหภูมิการซีลให้สม่ำเสมอ ช่วยลดของเสีย','งานแปรรูปอาหารและเตาอบ — ให้ความร้อนสม่ำเสมอตลอดกระบวนการ','เตาไฟฟ้า เซมิคอนดักเตอร์ และตู้\u2060ทดสอบสภาพแวดล้อม — ตรวจวัดและควบคุมอุณหภูมิหลายโซน']},
- c5:{g:'ข้อมูลจำเพาะและติดต่อ',t:'รุ่นหลักและข้อมูลติดต่อ',s:[['รุ่น','VX2 / VX3 / VX4 / VX7 / VX9','ครบทุกขนาดมาตรฐาน DIN'],['ไฟเลี้ยงและการ\u2060ป้องกัน','100–240V AC หรือ 24V DC','แผงหน้ากันฝุ่นและน้ำ IP65 · IP66']],unit:'VX SERIES',n:'HANYOUNG NUX VIETNAM CO., LTD.',a:'6th Floor, Van Gia Phat Building, N1 Dien Bien Phu, Binh Thanh Dist. (Thanh My Tay Ward), Ho Chi Minh City, Vietnam'}}
+ c5:{g:'ข้อมูลจำเพาะและติดต่อ',t:'รุ่นหลักและข้อมูลติดต่อ',s:[['รุ่น','VX2 / VX3 / VX4 / VX7 / VX9','ครบทุกขนาดมาตรฐาน DIN'],['ไฟเลี้ยงและการ\u2060ป้องกัน','100–240V AC หรือ 24V DC','แผงหน้ากันฝุ่นและน้ำ IP65 · IP66']],unit:'VX SERIES',n:'HANYOUNG NUX VIETNAM CO., LTD.'}}
 };
 
 const TEL='+84-28-3512-2065',MAIL='vietnam@hynux.com',WEB='www.hanyoungnux.com';
@@ -186,7 +186,7 @@ const VIEW=[
  d=>head(d.c4)+`<div class="grid4">${d.c4.i.map((s,i)=>`<div class="cell"><span class="ico">${ic(ICON.c4[i])}</span>${split(s)}</div>`).join('')}</div>`,
  d=>head(d.c5)+`<div class="spec-wrap"><dl class="spec">${d.c5.s.map(s=>`<div><dt>${esc(s[0])}</dt><dd>${esc(s[1])}<small>${esc(s[2])}</small></dd></div>`).join('')}</dl>
   <div class="unit-card"><strong>${esc(d.c5.unit)}</strong><img class="vx-img" crossorigin="anonymous" src="${VX_PHOTO}" alt="VX Series Models"></div></div>
-  <div class="box"><h3>${esc(d.c5.n)}</h3><div class="ln">${ic('map-pin')}<span>${esc(d.c5.a)}</span></div>
+  <div class="box"><h3>${esc(d.c5.n)}</h3>${d.c5.a?`<div class="ln">${ic('map-pin')}<span>${esc(d.c5.a)}</span></div>`:''}
   <div class="two"><div class="ln">${ic('phone')}<span>${TEL}</span></div><div class="ln">${ic('mail')}<span>${MAIL}</span></div></div><div class="ln">${ic('globe')}<span>${WEB}</span></div></div>`
 ];
 
