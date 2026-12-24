@@ -1,0 +1,20 @@
+:root{--leaf:#e4efcf;--sauce:#35190f;--gold:#f5a81c;--green:#3f7330}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--leaf);color:var(--sauce);font:500 42px/1.5 "Noto Sans KR",sans-serif;word-break:keep-all}
+.one .card{display:none}.one .card.on{display:block}
+.photo{position:absolute;inset:0 0 auto;height:640px;background:var(--gold) center/cover}
+.credit{position:absolute;right:28px;top:24px;padding:4px 14px;border-radius:8px;background:rgba(53,25,15,.72);color:#fff;font-size:22px}
+.credit:empty{display:none}
+.body{position:absolute;inset:640px 0 0;padding:52px 72px 0}
+h1,h2,.big{font-family:Jua,sans-serif;font-weight:400;line-height:1.18}
+h2{font-size:78px;margin-bottom:30px}
+li{list-style:none;padding-left:34px;position:relative;margin-bottom:14px}
+li::before{content:"";position:absolute;left:0;top:24px;width:16px;height:16px;border-radius:50%;background:var(--gold)}
+b{font-weight:700;color:var(--green)}
+.why{margin-top:26px;padding:22px 30px;border-radius:20px;background:#fff;font-size:37px;text-wrap:balance}
+.big{display:flex;gap:56px;margin-bottom:24px;font-size:104px;line-height:1}
+.big small{display:block;margin-top:10px;font:500 32px "Noto Sans KR",sans-serif}
+.cover .photo{height:800px}.cover .body{top:800px;background:var(--sauce);color:#fff;padding-top:58px}
+.cover h1{font-size:112px}.cover h1 em{font-style:normal;color:var(--gold)}
+.cover p{margin-top:28px;font-size:44px}
