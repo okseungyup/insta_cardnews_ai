@@ -6,3 +6,7 @@ archive/
 images/
 preview/
 prompts/
+
+# 설치 파일
+node_modules/
+.vercel/

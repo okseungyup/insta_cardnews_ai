@@ -1,0 +1,10 @@
+{
+  "name": "insta-cardnews-ai",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
